@@ -24,7 +24,7 @@ nimble-rs-sys = { version = "0.2", path = "nimble-rs-sys", default-features = fa
 nimble-rs = { version = "0.2", path = "nimble-rs" }
 
 bt-hci = "0.10"
-embassy-sync = "0.8"
+embassy-sync = "0.9"
 embassy-futures = "0.1"
 embassy-time = "0.5"
 critical-section = "1"
